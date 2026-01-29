@@ -1,0 +1,15 @@
+# Build artifacts
+*.exe
+*.obj
+*.ilk
+*.pdb
+
+# Visual Studio Code
+.vscode/
+
+# Compiler-generated files
+vc140.pdb
+
+# Windows specific
+Thumbs.db
+eDesktop.ini
